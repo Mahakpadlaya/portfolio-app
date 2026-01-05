@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import AboutMe from './aboutme/AboutMe';
+import AboutMe from './aboutMe/AboutMe';
 
 const Hero = () => {
   const [show, setShow]= useState(false);
