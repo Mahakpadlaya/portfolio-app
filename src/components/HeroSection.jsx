@@ -12,7 +12,7 @@ const Hero = () => {
       <div className="relative z-10">
         {/* Heading */}
         <h1 className="text-5xl md:text-5xl lg:text-6xl font-extrabold mb-4">
-          Hello, I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-900 to-purple-500">Mahak Padalya</span>
+          Hello, I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-900 to-purple-500">Mahak Padlaya</span>
         </h1>
 
         {/* Description */}
