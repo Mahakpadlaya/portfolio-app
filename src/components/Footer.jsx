@@ -8,7 +8,7 @@ import Logo from '../components/images/logo.jpeg'
 const Footer = () => {
   return (
     <div className=' bg-gray-100 py-8'>
-        <h2 className='text-center'>Mahak Padalya © 2026</h2>
+        <h2 className='text-center'>Mahak Padlaya © 2026</h2>
         <div className='flex justify-center items-center'>
         <img src={Logo} alt='Brand_Logo' className='w-28 sm:w-28 md:w-54 lg:w-56 xl:w-56 mt-3 mb-1 h-auto '/>
         </div>
